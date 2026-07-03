@@ -1,0 +1,464 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>NAVJOT BRAR | Share Market Telegram Channel</title>
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: Poppins, sans-serif;
+      }
+
+      body {
+        background: linear-gradient(135deg, #0b1220, #111827, #0f172a);
+
+        color: white;
+
+        overflow-x: hidden;
+      }
+
+      .container {
+        width: 90%;
+        max-width: 1200px;
+        margin: auto;
+      }
+
+      header {
+        padding: 25px 0;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+      }
+
+      .logo {
+        font-size: 30px;
+        font-weight: 800;
+        color: #00d26a;
+
+        letter-spacing: 1px;
+      }
+
+      .hero {
+        padding: 90px 0;
+
+        display: flex;
+
+        justify-content: space-between;
+
+        align-items: center;
+
+        flex-wrap: wrap;
+
+        gap: 40px;
+      }
+
+      .hero-left {
+        flex: 1;
+
+        min-width: 320px;
+      }
+
+      .hero-right {
+        flex: 1;
+
+        display: flex;
+
+        justify-content: center;
+
+        min-width: 320px;
+      }
+
+      .hero h1 {
+        font-size: 60px;
+
+        line-height: 1.1;
+
+        margin-bottom: 20px;
+      }
+
+      .hero h1 span {
+        color: #00d26a;
+      }
+
+      .hero p {
+        font-size: 18px;
+
+        color: #b7bcc6;
+
+        line-height: 1.8;
+
+        margin-bottom: 35px;
+      }
+
+      .btn {
+        display: inline-block;
+
+        padding: 18px 42px;
+
+        background: #229ed9;
+
+        border-radius: 60px;
+
+        color: #fff;
+
+        font-size: 18px;
+
+        font-weight: 600;
+
+        text-decoration: none;
+
+        transition: 0.3s;
+
+        box-shadow: 0 10px 25px rgba(34, 158, 217, 0.35);
+      }
+
+      .btn:hover {
+        transform: translateY(-5px);
+      }
+
+      .stats {
+        display: flex;
+
+        gap: 25px;
+
+        margin-top: 45px;
+
+        flex-wrap: wrap;
+      }
+
+      .card {
+        background: #192233;
+
+        padding: 20px;
+
+        border-radius: 18px;
+
+        width: 180px;
+
+        border: 1px solid rgba(255, 255, 255, 0.05);
+      }
+
+      .card h2 {
+        font-size: 32px;
+
+        color: #00d26a;
+      }
+
+      .card p {
+        margin-top: 10px;
+
+        color: #ccc;
+
+        font-size: 14px;
+      }
+
+      .phone {
+        width: 340px;
+
+        background: #151e2f;
+
+        border-radius: 35px;
+
+        padding: 20px;
+
+        box-shadow: 0 25px 60px rgba(0, 0, 0, 0.45);
+      }
+
+      .screen {
+        background: #101827;
+
+        border-radius: 25px;
+
+        padding: 20px;
+      }
+
+      .channel {
+        text-align: center;
+
+        padding: 25px 15px;
+      }
+
+      .channel img {
+        width: 90px;
+
+        height: 90px;
+
+        border-radius: 50%;
+
+        margin-bottom: 15px;
+      }
+
+      .channel h3 {
+        font-size: 28px;
+
+        margin-bottom: 10px;
+      }
+
+      .channel p {
+        color: #b8b8b8;
+
+        font-size: 15px;
+      }
+
+      .signal {
+        margin-top: 25px;
+
+        background: #1e293b;
+
+        padding: 18px;
+
+        border-radius: 18px;
+
+        margin-bottom: 15px;
+      }
+
+      .signal strong {
+        color: #00ff84;
+
+        display: block;
+
+        margin-bottom: 8px;
+
+        font-size: 17px;
+      }
+
+      .signal small {
+        color: #aaa;
+      }
+
+      .features {
+        padding: 80px 0;
+      }
+
+      .title {
+        text-align: center;
+
+        font-size: 42px;
+
+        margin-bottom: 55px;
+      }
+
+      .grid {
+        display: grid;
+
+        grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+
+        gap: 25px;
+      }
+
+      .feature {
+        background: #172033;
+
+        padding: 30px;
+
+        border-radius: 20px;
+
+        transition: 0.3s;
+
+        border: 1px solid rgba(255, 255, 255, 0.05);
+      }
+
+      .feature:hover {
+        transform: translateY(-10px);
+      }
+
+      .feature h3 {
+        margin-bottom: 15px;
+
+        font-size: 22px;
+
+        color: #00d26a;
+      }
+
+      .feature p {
+        color: #b6b6b6;
+
+        line-height: 1.8;
+      }
+
+      .cta {
+        padding: 90px 0;
+
+        text-align: center;
+      }
+
+      .cta h2 {
+        font-size: 46px;
+
+        margin-bottom: 20px;
+      }
+
+      footer {
+        padding: 30px;
+
+        text-align: center;
+
+        color: #888;
+
+        border-top: 1px solid rgba(255, 255, 255, 0.08);
+      }
+
+      @media (max-width: 900px) {
+        .hero {
+          text-align: center;
+        }
+
+        .hero h1 {
+          font-size: 42px;
+        }
+
+        .stats {
+          justify-content: center;
+        }
+      }
+    </style>
+  </head>
+
+  <body>
+    <div class="container">
+      <header>
+        <div class="logo">📈 NAVJOT BRAR</div>
+
+        <a href="https://t.me/+ZzMiX3VVayE4NTJl" class="btn">🚀 Join Telegram</a>
+      </header>
+
+      <section class="hero">
+        <div class="hero-left">
+          <h1>Join <span>NAVJOT BRAR</span><br />Share Market Community</h1>
+
+          <p>
+            Daily Intraday Calls • Swing Picks • Positional Stocks • BankNifty &
+            Nifty Analysis • Educational Content • Market Updates
+          </p>
+
+          <a href="https://t.me/+ZzMiX3VVayE4NTJl" class="btn">
+            🚀 Join Telegram
+          </a>
+
+          <div class="stats">
+            <div class="card">
+              <h2>50K+</h2>
+
+              <p>Active Traders</p>
+            </div>
+
+            <div class="card">
+              <h2>95%</h2>
+
+              <p>Accuracy Rate*</p>
+            </div>
+
+            <div class="card">
+              <h2>Daily</h2>
+
+              <p>Market Updates</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-right">
+          <div class="phone">
+            <div class="screen">
+              <div class="channel">
+                <img
+                  src="https://cdn-icons-png.flaticon.com/512/2111/2111646.png"
+                />
+
+                <h3>NAVJOT BRAR</h3>
+
+                <p>Premium Share Market Telegram Channel</p>
+              </div>
+
+              <div class="signal">
+                <strong>BUY: TATA MOTORS</strong>
+
+                Target: ₹985
+
+                <br />
+
+                SL: ₹952
+
+                <br /><br />
+
+                <small>Risk Management Recommended</small>
+              </div>
+
+              <div class="signal">
+                <strong>BANKNIFTY VIEW</strong>
+
+                Bullish Above 58,300
+
+                <br />
+
+                Bearish Below 58,050
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="features">
+        <h2 class="title">Why Join NAVJOT BRAR?</h2>
+
+        <div class="grid">
+          <div class="feature">
+            <h3>📊 Daily Trading Calls</h3>
+
+            <p>
+              High-quality intraday and swing trading opportunities with proper
+              entry, target and stop-loss levels.
+            </p>
+          </div>
+
+          <div class="feature">
+            <h3>📈 Live Market Updates</h3>
+
+            <p>
+              Stay informed with timely market news, technical analysis and
+              trading strategies throughout the day.
+            </p>
+          </div>
+
+          <div class="feature">
+            <h3>🎯 Risk Management</h3>
+
+            <p>
+              Learn disciplined trading with position sizing, capital protection
+              and risk management guidance.
+            </p>
+          </div>
+
+          <div class="feature">
+            <h3>💰 Educational Content</h3>
+
+            <p>
+              Master price action, chart patterns, options trading and market
+              psychology.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="cta">
+        <h2>Ready to Trade Smarter?</h2>
+
+        <br />
+
+        <a href="https://t.me/+ZzMiX3VVayE4NTJl" class="btn">
+          🚀 Join Telegram
+        </a>
+      </section>
+    </div>
+
+    <footer>© 2026 NAVJOT BRAR • All Rights Reserved</footer>
+  </body>
+</html>
